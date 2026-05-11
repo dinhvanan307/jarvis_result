@@ -1,0 +1,2 @@
+model,time,accuracy,total_count,Count,Relative location
+jarvis-vicuna-7B-clip,2026-05-11 12:31:51,0.6608695652173913,805,"{'accuracy': 0.6524663677130045, 'total': 446}","{'accuracy': 0.6713091922005571, 'total': 359}"
